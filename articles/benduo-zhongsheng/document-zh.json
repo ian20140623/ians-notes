@@ -1,0 +1,128 @@
+{
+  "archived_from": "studio/data/document.json snapshots[label=P030].state",
+  "snapshot_at": "2026-11-22T13:22:23.781Z",
+  "snapshot_assets": [
+    {
+      "id": "high-point-overview",
+      "title": "Buy at the Peak, Hold Until Today",
+      "caption": "TSMC uses successive dividend reinvestment calculations. HTC retains the original adjusted data.",
+      "source": "https://investor.tsmc.com/english/dividends",
+      "src": "",
+      "nativeHtml": "<style data-portrait-theme=\"6065f6e032135e4e535e6308c2912d983da621128cd8e516de1b82c94d516169\">\n.portrait-shell{container-type:inline-size;width:100%;max-width:900px;color:#E5EDF2;font-family:'PingFang TC','Noto Sans CJK TC',system-ui,sans-serif;line-height:1.5;margin:0 auto}\n.portrait-shell *{box-sizing:border-box}.portrait-canvas{background:#0D1B2A;padding:4cqw 5.333333333333334cqw 2.7cqw;display:flex;flex-direction:column;gap:7.111111111111111cqw}\n.portrait-shell h1,.portrait-shell h2,.portrait-shell h3,.portrait-shell p{margin:0}.portrait-header{display:flex;flex-direction:column;gap:4cqw}.portrait-kicker{font-size:2.7777777777777777cqw;color:#9AC6DC;line-height:1.3}.portrait-title{font-size:5.333333333333334cqw!important;font-weight:700;line-height:1.3!important;color:#F5F8FA!important}\n.portrait-rows{display:flex;flex-direction:column;gap:2.666666666666667cqw}.portrait-row{display:grid;grid-template-columns:22% minmax(0,1fr);gap:2.3cqw}.portrait-row:not(:last-child){padding-bottom:2.666666666666667cqw;border-bottom:2px solid #294255}.portrait-name{font-size:2.7777777777777777cqw;color:#9AC6DC;font-weight:650;line-height:1.5}.portrait-row .portrait-name{font-size:4.222222222222222cqw;font-weight:700}.portrait-copy{display:flex;flex-direction:column;gap:1.7777777777777777cqw}.portrait-claim{font-size:4.222222222222222cqw!important;line-height:1.35!important;font-weight:700;color:#F5F8FA!important}.portrait-body{font-size:3.5555555555555554cqw!important;line-height:1.5!important;color:#ADC3D0!important}.portrait-date{font-size:2.7777777777777777cqw!important;line-height:1.4;color:#9AC6DC!important}.portrait-conclusion{border-top:2px solid #294255;padding-top:3.1cqw;display:flex;flex-direction:column;gap:2.2cqw}.portrait-reason{display:grid;grid-template-columns:17% minmax(0,1fr);gap:2.3cqw}.portrait-icon{width:100%;height:auto;object-fit:contain}.portrait-reason:not(:last-child){padding-bottom:2.7cqw;border-bottom:2px solid #294255}\n.portrait-footer{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2.2cqw 2.7cqw;align-items:end}.portrait-note{font-size:2cqw!important;line-height:1.5!important;color:#ADC3D0!important}.portrait-signature{font-size:2.666666666666667cqw!important;line-height:1.3;color:#ADC3D0!important;white-space:nowrap}.portrait-signature-line{grid-column:2;justify-self:end;width:8cqw;height:3px;background:#BC7F85}\n.portrait-copy a,.portrait-inline-sources a{color:inherit;text-decoration:underline;text-decoration-color:#627f91;text-underline-offset:4px}.portrait-sources{background:#f2f6f9;border:1px solid #dce6ed;padding:12px 16px;margin-top:12px;color:#34576d;font:14px/1.8 system-ui}.portrait-sources summary{cursor:pointer;font-weight:650}.portrait-sources li{margin:12px 0}.portrait-sources a{color:#226e94;overflow-wrap:anywhere}\n\n.bn-rows{display:flex;flex-direction:column}\n.bn-row{padding:32px 0;border-bottom:2px solid #294255}.bn-row:first-child{padding-top:0}.bn-row:last-child{border-bottom:0;padding-bottom:0}\n.bn-label{font-size:38px;font-weight:700;color:#9AC6DC;line-height:1.3;margin:0 0 16px}\n.bn-pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}\n.bn-k{font-size:25px;color:#ADC3D0;line-height:1.3;margin:0}\n.bn-v{font-size:88px;font-weight:800;line-height:1.1;color:#F5F8FA;margin:0;letter-spacing:-1px;white-space:nowrap}\n.bn-v small{font-size:44px;font-weight:700;margin-left:6px}\n.bn-refs{margin:0;padding-top:24px;border-top:2px solid #294255;display:flex;flex-direction:column;gap:6px}.bn-refs p{margin:0;white-space:nowrap;font-size:21px;line-height:1.45;color:#ADC3D0}\n.bn-raw{margin:16px 0 0;font-size:25px;line-height:1.45;color:#ADC3D0}\n.bn-row.bad .bn-label,.bn-row.bad .bn-v{color:#BC7F85}\n.bn-row.bad{border-left:6px solid #BC7F85;padding-left:24px;margin-top:8px}\n.bn-row.bad.hbar{border-left:0;padding-left:0;margin-top:0}.bn-row.bad.plain{border-left:0;padding-left:0;margin-top:0}.bn-row.bad.hbar::before{content:'';display:block;width:72px;height:3px;background:#BC7F85;margin:0 0 16px}\n.tl{display:flex;flex-direction:column;gap:40px}\n.tl-row{display:flex;flex-direction:column;gap:12px}\n.tl-label{font-size:28px;color:#9AC6DC;font-weight:650;line-height:1.3;margin:0}\n.tl-track{position:relative;height:36px}\n.tl-bar{position:absolute;left:0;top:0;height:36px;background:#9AC6DC;border-radius:0 4px 4px 0}\n.tl-row.bad .tl-bar{background:#BC7F85;border-radius:0}\n.tl-row.bad .tl-arrow{position:absolute;top:-10px;width:0;height:0;border-top:28px solid transparent;border-bottom:28px solid transparent;border-left:34px solid #BC7F85}\n.tl-meta{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;margin:0}\n.tl-years{font-size:32px;color:#ADC3D0}\n.tl-mult{font-size:64px;font-weight:800;color:#F5F8FA;line-height:1.1}\n.tl-row.bad .tl-mult,.tl-row.bad .tl-years,.tl-row.bad .tl-label{color:#BC7F85}\n.tl-axis{position:relative;height:40px;border-top:2px solid #294255;margin-top:-8px}\n.tl-tick{position:absolute;top:6px;transform:translateX(-50%);font-size:23px;color:#ADC3D0;white-space:nowrap}\n.tl-tick:first-child{transform:none}.tl-tick:last-child{transform:translateX(-100%)}\n</style><div class=\"portrait-shell\" data-portrait=\"portrait-v2-custom-bignum\"><div class=\"portrait-canvas\"><header class=\"portrait-header\"><h2 class=\"portrait-title\">買在高點，抱到現在</h2></header><div class=\"bn-rows\"><section class=\"bn-row\"><p class=\"bn-label\">台積電 2000 高點</p><div class=\"bn-pair\"><div><p class=\"bn-k\">回本</p><p class=\"bn-v\">10.7<small>年</small></p></div><div><p class=\"bn-k\">現在</p><p class=\"bn-v\">49.1<small>倍</small></p></div></div></section><section class=\"bn-row\"><p class=\"bn-label\">台積電 2007 高點</p><div class=\"bn-pair\"><div><p class=\"bn-k\">回本</p><p class=\"bn-v\">3.0<small>年</small></p></div><div><p class=\"bn-k\">現在</p><p class=\"bn-v\">49.6<small>倍</small></p></div></div></section><section class=\"bn-row\"><p class=\"bn-label\">台積電 疫情期間高點（2022）</p><div class=\"bn-pair\"><div><p class=\"bn-k\">回本</p><p class=\"bn-v\">2.1<small>年</small></p></div><div><p class=\"bn-k\">現在</p><p class=\"bn-v\">3.16<small>倍</small></p></div></div></section><section class=\"bn-row bad plain\"><p class=\"bn-label\">宏達電 2011 高點</p><div class=\"bn-pair\"><div><p class=\"bn-k\">未回本</p><p class=\"bn-v\">15<small>年</small></p></div><div><p class=\"bn-k\">現在</p><p class=\"bn-v\">−97%</p></div></div></section></div><div class=\"bn-refs\"><p>台積電 2000/02/11：盤中高 222（收盤 219）→ 還原 40.75；11/20 收盤 2,000</p><p>台積電 2007/07/13：盤中高 73.1（收盤 73.0）→ 還原 40.34；11/20 收盤 2,000</p><p>台積電 2022/01/17：盤中高 688（收盤 683）→ 還原 633.34；11/20 收盤 2,000</p><p>宏達電 2011/04/28：盤中高 1,300（收盤 1,300）→ 還原 1,024.77；11/20 收盤 30</p></div><footer class=\"portrait-footer\"><p class=\"portrait-note\">台積電：高點盤中價買進，配股及現金股利發放日收盤再投入；回本採收盤資產。<br>宏達電沿用原圖還原資料。計算至2026/11/20，不計稅費。<br>資料：台積電、臺灣證券交易所、Yahoo Finance；宏達電另含FinMind。</p><p class=\"portrait-signature\">Ian&#39;s Notes</p><div class=\"portrait-signature-line\" aria-hidden=\"true\"></div></footer></div></div><style>.bn-refs p{white-space:normal!important}.portrait-shell{overflow-wrap:anywhere}@container(max-width:700px){.bn-label{font-size:clamp(21px,4.222cqw,38px)}.bn-v{font-size:clamp(40px,9.778cqw,88px)}.bn-v small{font-size:clamp(22px,4.889cqw,44px)}.bn-k{font-size:clamp(16px,2.778cqw,25px)}.bn-raw{font-size:clamp(16px,2.778cqw,25px)}.bn-pair{gap:2.667cqw}.bn-row{padding:3.556cqw 0}.bn-refs p{font-size:clamp(14px,2.334cqw,21px)}.bn-refs{padding-top:2.667cqw}}@container(max-width:480px){.portrait-title{font-size:26px!important}.portrait-note{font-size:13px!important}.portrait-signature{font-size:16px!important}.bn-pair{grid-template-columns:1fr 1fr}.bn-raw{margin-top:12px;line-height:1.65}}</style>"
+    }
+  ],
+  "state": {
+    "articleVersion": "P030",
+    "cards": [
+      {
+        "id": "benduo-01",
+        "note": "每次股市大跌，如果我對公司和產業都有信心，我總是建議朋友：不要擔心，繼續加碼就對了。\n\n但說真的，每個人的財務狀況都不同。我覺得還是要好好談一下，我所認知的「本多終勝」到底是什麼意思。",
+        "tag": "段落 01",
+        "title": "",
+        "show_heading": false
+      },
+      {
+        "id": "benduo-02",
+        "note": "所謂的「本多」，就是本金要夠厚。\n\n這筆錢最好是你本來就沒有急著要用的閒錢。這樣你才承受得住它下跌時帶來的壓力。\n\n所以盡量不要用槓桿，特別是不要用跟股價連動的槓桿。\n\n很多時候，你最後可能是對的。但如果開了槓桿，在這個過程中只要撐不住保證金追繳，你就會砍在阿呆谷。等到最後一刻強力反彈的時候，已經和你無關了。",
+        "tag": "段落 02",
+        "title": "",
+        "show_heading": false
+      },
+      {
+        "id": "benduo-03",
+        "note": "如果槓桿的方式跟股價沒有連動，可能會好一些。\n\n比方說理財型房貸，用房子抵押來借錢。只要你還有辦法把利息繳出來，就不會因為股票大跌而直接被迫斷頭出場，至少算是穩固很多的方式。",
+        "tag": "段落 03",
+        "title": "",
+        "show_heading": false
+      },
+      {
+        "id": "benduo-04",
+        "note": "不用覺得沒有槓桿的人好像很吃虧、發財比較慢，其實真的不一定。\n\n突然暴跌的時候，融資斷頭會把已經非常低的股價，再壓到幾乎荒謬的水準。如果你沒有槓桿，手上也還有閒錢，能夠等到那個時候買進，當股價大幅上揚，你賺的錢也不會比用槓桿的人少。\n\n何況，你至少永遠不會因為繳不出保證金，而離開這個市場。",
+        "tag": "段落 04",
+        "title": "",
+        "show_heading": false
+      },
+      {
+        "id": "benduo-path-dependence",
+        "title": "",
+        "note": "如果你看好一家公司的成長潛力，認為它有數倍上漲的機會，接下來的問題就是：你有沒有辦法一路參與？\n\n比方說，你在100元買進，股價中間跌到50元，甚至20元，最後卻漲到500元。如果投入的是閒錢，你有能力承受中間的下跌，就有機會等到最後的成果。但如果用了槓桿，你可能早就因為繳不出保證金而被迫出場，後面的上漲也與你無關。\n\n沒有槓桿，一路持有，報酬取決於買進與賣出的價格，這叫「路徑不相依」；但用了可能被迫斷頭的槓桿，中間股價怎麼走，就會決定你能不能撐到最後，這就變成「路徑相依」。",
+        "show_heading": false
+      },
+      {
+        "id": "benduo-11",
+        "note": "用比較大的尺度回頭看，事後看來一路向上成長的半導體，也遇過2000年至2002年的網路泡沫、2007年至2008年的金融風暴，以及2022年的大跌。\n\n如果在低點買進台積電，報酬率當然非常好。但即使買在前一波高點，長期抱到現在，也仍然有非常出色的成果。高低點買進的差距確實很大，可是高點買進的報酬，本身也已經很好。\n\n網路泡沫那一波，買在2002/10/08的最低點35.6元(還原除權息後股價約為12.88元)，一路持股到上個星期五，也就是2026/11/20，報酬高達155.3倍。然而，即使買在2000/02/11的最高點222元(還原除權息後股價約為40.75元)，持有到同一天，仍然有49.1倍。[1]\n\n金融風暴那一波，買在2008/11/20的最低點，持有到2026/11/20，報酬是93.4倍；但即使買在2007/07/13的最高點，持有到同一天，也有49.6倍。[2]\n\n2022年那一波，買在2022/10/25的最低點，持有到2026/11/20，是5.75倍；買在2022/01/17的最高點，持有到同一天，也有3.16倍。[3]",
+        "tag": "段落 05",
+        "title": "",
+        "show_heading": false
+      },
+      {
+        "id": "benduo-12",
+        "note": "當然，我們都已經知道台積電後來輝煌的表現，有的朋友可能會說，你這樣是故意挑好的來講啊！比較專業的說法，這個叫做倖存者偏差。\n\n發展比較沒有這麼順利的例子是宏達電。宏達電早年是 Windows Mobile 最重要的合作夥伴，後來也趕上了 Android，全世界第一支 Android 手機就是它做的，2011 年股價還衝到 1,300 元，當上股王。可是 Android 手機很快變成大家都能做的東西，宏達電沒有自己的作業系統，也沒有守得住的關鍵技術，沒有特別的零組件供應優勢，或者是足夠大的規模優勢，於是就被三星和後來的中國品牌夾殺，到了2026/11/20，收盤價只剩30元，當年在高點買的人，大部分的本金都已經虧掉了。\n\n而且不只宏達電，早期那一批 Android 玩家幾乎都被洗掉了，LG 退出手機市場。2012年前後，中國市場曾有合稱「中華酷聯」的四大本土手機品牌，也就是中興、華為、酷派與聯想。如今，仍位居第一梯隊的只剩華為。最後留下來的面孔，跟一開始的完全不一樣，除了三星以外，幾乎都是後來才進場的。所以產業趨勢對，不代表你買的那家公司撐得過去。\n\n同樣買在高點，台積電後來都回本了，宏達電卻仍虧損約97%：在2000/02/11、2007/07/13與2022/01/17買進台積電，按股利再投入後的收盤資產計算，分別約花10.7年、3.0年與2.1年回本。可是，如果在2011/04/28以1,300元買進宏達電，抱到2026/11/20，股價只剩30元；即使計入股息再投入，超過15年仍未回本，整體虧損約97%。\n\n[[exhibit:high-point-overview]]",
+        "tag": "段落 06",
+        "title": "",
+        "show_heading": false
+      },
+      {
+        "id": "benduo-15",
+        "title": "",
+        "note": "然而，你也不用每一檔都看對。只要看對的股票帶來的獲利夠多，又能長期有耐心地參與，仍然可能有不錯的報酬率。\n\n舉個例子：假設在宏達電股價最高的那一天（2011/04/28），你剛好一半的錢買宏達電、一半買台積電。抱到 2026/11/20，宏達電那一半幾乎歸零，可是台積電那一半漲了 40 幾倍，整體還是有 21 倍左右的報酬，年化報酬率大約 21.7%。\n\n就算你是平均買了五檔股票，裡面只有一檔是台積電，另外四檔都跟宏達電一樣，跌到剩下不到原來的 3%，100 萬也還是會變成大約 850 萬，年化報酬率大約 14.7%。五檔看錯了四檔，結果還是很不錯。",
+        "tag": "段落 09",
+        "show_heading": false
+      },
+      {
+        "id": "benduo-14",
+        "note": "確實，在台灣甚至是全世界，最近的投資主流都是科技股。既然是這樣，還是要牢記在心：科技股面臨技術和環境的變化，它的變動是非常劇烈的。這也就是為什麼我們可以看到台積電這幾年的股價可以數倍地成長，但是再大的公司，只要環境一變化的話，它的股價也是可以迅速反向移動。\n\n因此，確認它的競爭力和產業需求是不是真的存在，這是非常重要且核心的事情。",
+        "tag": "段落 07",
+        "title": "",
+        "show_heading": false
+      },
+      {
+        "id": "benduo-13",
+        "note": "把時間拉長，你不必猜中每一次高低點，也不必每一檔股票都看對。只要有能力長期參與，讓看對的股票帶來的獲利超過看錯的損失，你仍然有機會得到豐厚的報酬。",
+        "tag": "段落 08",
+        "title": "",
+        "show_heading": false
+      },
+      {
+        "id": "benduo-sources",
+        "title": "",
+        "note": "附註與資料來源：\n\n[1] 網路泡沫：2002/10/08低點收盤價為35.6元，還原除權息後股價約12.88元；持有約24.1年，年化報酬率約23.3%。2000/02/11高點盤中最高價為222元，還原除權息後股價約40.75元；持有約26.8年，年化報酬率約15.7%；首次收盤回本日為2010/11/01。\n\n[2] 金融風暴：2008/11/20低點收盤價為36.8元，還原除權息後股價約21.41元；持有約18.0年，年化報酬率約28.7%。2007/07/13高點盤中最高價為73.1元，還原除權息後股價約40.34元；持有約19.4年，年化報酬率約22.3%；首次收盤回本日為2010/07/23。\n\n[3] 2022年下跌：2022/10/25低點收盤價為371元，還原除權息後股價約347.55元；持有約4.1年，年化報酬率約53.7%。2022/01/17高點盤中最高價為688元，還原除權息後股價約633.34元；持有約4.8年，年化報酬率約26.8%；首次收盤回本日為2024/02/15。\n\n資料來源：股利採台積電官方普通股歷年股利分派；台積電再投入使用Yahoo Finance逐日行情，早期買進日及發放日價格以臺灣證券交易所歷史收盤價覆核修正，逐次計算持股、期末資產倍數及年化報酬率。宏達電比較沿用原圖的還原資料(臺灣證券交易所、FinMind、Yahoo Finance)。\n\n文中「還原除權息後股價」已計入股票股利，並假設現金股息於發放日以收盤價全數再投入。",
+        "tag": "段落 09",
+        "show_heading": false
+      }
+    ],
+    "outlineVersion": "OL004",
+    "title": "論本多終勝",
+    "outlineRevision": "O005",
+    "versions": {
+      "interfaceVersion": "V15.2",
+      "adapterVersion": "INT-001",
+      "documentStructureVersion": null,
+      "documentStructureApplicable": false,
+      "documentStructureReason": "本篇為部落格文章，不適用公司持續追蹤的研究結構"
+    },
+    "sourceOutlineVersion": "OL004",
+    "sourceOutlineRevision": "O005",
+    "sourceArticleVersion": "Ian 口述整理稿（OL004 大綱 O005）",
+    "contentFormat": "plain-text",
+    "outputProfile": {
+      "id": "plain-text-v1",
+      "mediaType": "text/plain",
+      "encoding": "utf-8",
+      "newline": "LF",
+      "includeDocumentTitle": true,
+      "sectionHeadings": "omit",
+      "sectionSeparator": "\n\n────────────────────\n\n",
+      "preserveEmoji": true,
+      "markup": "literal",
+      "adapterVersion": "TXT-001"
+    },
+    "exhibitEdits": {
+      "high-point-overview": {
+        "title": "買在高點，抱到現在",
+        "caption": "台積電按官方股利逐次再投入計算，高點以盤中最高價買進，回本採每日收盤資產；宏達電沿用原圖還原資料。",
+        "source": "https://investor.tsmc.com/english/dividends"
+      }
+    }
+  }
+}

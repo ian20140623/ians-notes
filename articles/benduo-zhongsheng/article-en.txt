@@ -1,0 +1,135 @@
+To Finish First, You Must First Finish
+
+First published: November 22, 2026
+
+Staying Power · TSMC 台積電 · HTC 宏達電 · Long-Term View
+
+Whenever stocks fall sharply, if I remain confident in the companies and their industries, I tend to tell my friends: don't worry, keep adding to your positions.
+
+But everyone's financial situation is different. I think it is worth taking a closer look at what it actually takes to stay invested.
+
+The first requirement is a solid financial footing.
+
+Ideally, you are investing money you will not need anytime soon. That gives you the capacity to withstand the pressure of falling prices.
+
+So try to avoid leverage, especially borrowing arrangements tied to the value of your shares.
+
+You may ultimately be right. But if you use leverage and cannot meet a margin call along the way, you can end up selling at the worst possible moment. When the sharp rebound finally comes, you are no longer there to benefit.
+
+Borrowing that is not tied to your share prices may be somewhat more manageable.
+
+Take a home equity line of credit, for example. The loan is secured against your home. As long as you can keep paying the interest, a stock market plunge will not directly trigger a forced liquidation of your shares. That at least gives you a much more stable financing arrangement.
+
+Investing without leverage does not necessarily put you at a disadvantage or mean you will build wealth more slowly.
+
+During a sudden crash, forced selling by leveraged investors can push already depressed share prices down to almost absurd levels. If you have no leverage and still have cash available, you can wait for those opportunities. When prices recover sharply, you may make just as much money as someone who borrowed to invest.
+
+And at least you will never be forced out of the market because you cannot meet a margin call.
+
+Suppose you like a company's growth potential and believe its shares could rise severalfold. The next question is: can you stay invested throughout the journey?
+
+Say you buy at 100. The price falls to 50, or even 20, before eventually reaching 500. If you invested money you can afford to leave alone, you may be able to withstand the decline and stay for the eventual result. With leverage, however, a margin call could force you out long before then. The subsequent gains would have nothing to do with you.
+
+Without leverage, if you hold throughout, your return depends on your purchase and sale prices. This is called path independence. With leverage that can force you to liquidate, the route prices take in between determines whether you can make it to the end. Your outcome becomes path dependent.
+
+Take a longer view. The semiconductor industry looks like a story of sustained growth in hindsight, but it still went through the dot-com bust of 2000 to 2002, the financial crisis of 2007 to 2008, and the sell-off in 2022.
+
+Buying TSMC at the lows would, of course, have produced extraordinary results. Yet buying at the preceding peaks and holding for the long term would also have worked out remarkably well. The gap between buying high and buying low is substantial, but the results from buying high are already very good in their own right.
+
+During the dot-com bust, buying at the low of NT$35.6 on October 8, 2002 (about NT$12.88 after adjustment for stock and cash dividends) and holding through last Friday, November 20, 2026, would have grown the investment to 155.3 times its original value. Yet even buying at the peak of NT$222 on February 11, 2000 (about NT$40.75 on the same adjusted basis) and holding to the same date would still have produced 49.1 times the original investment.[1]
+
+During the financial crisis, buying at the low on November 20, 2008 and holding to November 20, 2026 would have produced 93.4 times the original investment. Buying at the peak on July 13, 2007 and holding to the same date would still have produced 49.6 times.[2]
+
+For the 2022 sell-off, buying at the low on October 25, 2022 and holding to November 20, 2026 would have produced 5.75 times the original investment. Buying at the peak on January 17, 2022 and holding to the same date would still have produced 3.16 times.[3]
+
+Of course, we already know how well TSMC went on to perform. Some readers might say I am deliberately picking a winner. The technical term is survivorship bias.
+
+HTC offers a less fortunate example. It was an important early partner for Windows Mobile and later caught the Android wave, making the world's first Android phone. In 2011, its shares reached NT$1,300, making it Taiwan's highest-priced stock. But Android phones soon became something almost anyone could make. HTC had no operating system of its own, no defensible core technology, no particular advantage in access to components, and no sufficient advantage in scale. It was squeezed between Samsung and the Chinese brands that followed. By November 20, 2026, its closing share price was just NT$30. Anyone who had bought at the peak had lost most of their principal.
+
+HTC was not alone. Almost that entire early generation of Android manufacturers was swept aside. LG left the smartphone business. Around 2012, four major domestic smartphone brands in China, ZTE, Huawei, Coolpad and Lenovo, were collectively known as Zhong Hua Ku Lian. Today, only Huawei remains in the leading tier. The surviving names look very different from the original lineup. Apart from Samsung, almost all entered later. Getting the industry trend right does not mean the company you buy will survive it.
+
+Both examples involve buying at a peak, yet TSMC eventually recovered the initial investment while HTC remained down about 97%. Buying TSMC on February 11, 2000, July 13, 2007 or January 17, 2022 would have taken about 10.7, 3.0 or 2.1 years, respectively, to break even, based on the closing value of the holdings with dividends reinvested. In contrast, buying HTC at NT$1,300 on April 28, 2011 and holding to November 20, 2026 would have left you with a share price of just NT$30. Even with dividends reinvested, the investment had not broken even after more than 15 years and was still down about 97%.
+
+Exhibit 1 | Long-term results from buying at the peaks
+
+Buy at the Peak, Hold Until Today
+
+TSMC: 2000 peak
+
+Break-even
+
+10.7yr
+
+Value today
+
+49.1×
+
+TSMC: 2007 peak
+
+Break-even
+
+3.0yr
+
+Value today
+
+49.6×
+
+TSMC: 2022 pandemic peak
+
+Break-even
+
+2.1yr
+
+Value today
+
+3.16×
+
+HTC: 2011 peak
+
+Not recovered
+
+15yr
+
+Value today
+
+−97%
+
+TSMC 2000/02/11: intraday high 222 (close 219), adjusted 40.75; 11/20 close 2,000
+
+TSMC 2007/07/13: intraday high 73.1 (close 73.0), adjusted 40.34; 11/20 close 2,000
+
+TSMC 2022/01/17: intraday high 688 (close 683), adjusted 633.34; 11/20 close 2,000
+
+HTC 2011/04/28: intraday high 1,300 (close 1,300), adjusted 1,024.77; 11/20 close 30
+
+TSMC: buy at the intraday peak; include stock dividends and reinvest cash dividends at the payment-date close. Break-even uses closing asset values.
+
+HTC retains the original adjusted data. Calculated through 2026/11/20, excluding taxes and fees.
+
+Sources: TSMC, Taiwan Stock Exchange, Yahoo Finance; HTC also uses FinMind. Prices in NT$.
+
+Ian's Notes
+
+Still, you do not have to get every stock right. If the winners earn enough and you have the patience to stay invested for the long term, you can still achieve a good overall return.
+
+For example, suppose you invested half your money in HTC and half in TSMC on the day HTC's share price peaked (April 28, 2011). By November 20, 2026, the HTC half would have almost disappeared, but the TSMC half would have grown to more than 40 times its original value. The overall portfolio would still be worth about 21 times the original investment, an annualized return of roughly 21.7%.
+
+Even if you split your money equally among five stocks, with just one TSMC and four others that each fell to less than 3% of their original value, NT$1 million would still have become about NT$8.5 million, an annualized return of roughly 14.7%. You could get four out of five stocks wrong and still do quite well.
+
+Technology stocks have been at the center of investing in Taiwan and much of the rest of the world lately. That makes it especially important to remember how sharply they can move when technology and business conditions change. TSMC's share price has risen severalfold in recent years. But however large a company becomes, its share price can reverse just as quickly when conditions change.
+
+Checking whether its competitive advantages and the demand for its industry are genuinely there remains central to the investment decision.
+
+Take a long view. You do not have to call every market peak and trough, or get every stock right. If you can stay invested for the long term and your winners more than make up for your losers, substantial returns are still possible.
+
+Notes and Sources
+
+[1] Dot-com bust: the low closing price on October 8, 2002 was NT$35.6, equivalent to an adjusted price of about NT$12.88. The holding period was about 24.1 years, with an annualized return of about 23.3%. The intraday high on February 11, 2000 was NT$222, equivalent to an adjusted price of about NT$40.75. The holding period was about 26.8 years, with an annualized return of about 15.7%. The first closing break-even date was November 1, 2010.
+
+[2] Financial crisis: the low closing price on November 20, 2008 was NT$36.8, equivalent to an adjusted price of about NT$21.41. The holding period was about 18.0 years, with an annualized return of about 28.7%. The intraday high on July 13, 2007 was NT$73.1, equivalent to an adjusted price of about NT$40.34. The holding period was about 19.4 years, with an annualized return of about 22.3%. The first closing break-even date was July 23, 2010.
+
+[3] The 2022 sell-off: the low closing price on October 25, 2022 was NT$371, equivalent to an adjusted price of about NT$347.55. The holding period was about 4.1 years, with an annualized return of about 53.7%. The intraday high on January 17, 2022 was NT$688, equivalent to an adjusted price of about NT$633.34. The holding period was about 4.8 years, with an annualized return of about 26.8%. The first closing break-even date was February 15, 2024.
+
+Sources: dividend distributions come from TSMC's official dividend history. TSMC reinvestment prices use Yahoo Finance daily market data, with early purchase-date and dividend-payment-date prices checked and corrected against Taiwan Stock Exchange historical closing prices. Share counts, final investment multiples and annualized returns are calculated step by step. The HTC comparison retains the adjusted data used in the original chart (Taiwan Stock Exchange, FinMind and Yahoo Finance).
+
+Adjusted prices account for stock dividends and assume cash dividends are fully reinvested at the closing price on each payment date.
