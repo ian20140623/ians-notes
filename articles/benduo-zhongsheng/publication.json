@@ -21,8 +21,8 @@
     "en": "https://iansnotes.com/en/to-finish-first-you-must-first-finish/",
     "note": "舊網址於 2026-11-22 改 slug 後 301 轉址到新網址（slug-sync-receipt 記錄 oldUrlsRedirectVerified；2026-12-04 curl 再次確認 301）。"
   },
-  "facebook_url": null,
-  "facebook_url_note": "本多終勝工作資料夾與跨專案 publication-records.md 都沒有保存粉專貼文永久連結；Facebook 未登入無法讀取粉專頁（HTTP 400）。",
+  "facebook_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0STkGr2dxUYJ1KC8QvvUyricpE9X392nicDf5gEfqCP7HRaGFvtRckaMUYrotVBeul&id=61594601325929",
+  "facebook_url_note": "Ian 於 2026-12-04 從已登入的 Facebook 粉專提供永久連結。",
   "linkedin_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7530295784144261120/",
   "variants": [
     "full-article.html",
@@ -58,6 +58,6 @@
     "website_zh": "curl 200；正文逐段比對與 publish-sync-P030 存檔的 website-live.html 一致，差異只有開頭標籤多了 Long-Term View（LinkedIn 資料夾的 website-tags-receipt 記錄已加入 Long-Term View 標籤）。",
     "website_en": "curl 200；正文逐段比對與 english-web-P033 存檔的 published-page.html 一致，差異只有開頭標籤多了 Long-Term View。",
     "linkedin": "curl 200 公開頁；結構化資料 articleBody 為中英雙語，兩個 lnkd.in 短連結分別轉到英文與中文新網址；附圖與本機 english-chart-no-exhibit 視覺一致（LinkedIn 轉為 800px JPEG）。",
-    "facebook": "未核對：沒有貼文永久連結，未登入無法讀取粉專。"
+    "facebook": "永久連結由 Ian 於 2026-12-04 提供；貼文內文未由 Grok Bot 另行核對。"
   }
 }
