@@ -1,0 +1,105 @@
+{
+  "id": "export-rerating-20261228",
+  "title": "美國的科技出口管制，會不會反而讓科技股的評價上升？",
+  "title_en": "Could U.S. Tech Export Controls Actually Raise Tech Stock Valuations?",
+  "author": "Ian Chang",
+  "status": "published",
+  "archived_at": "2026-12-30",
+  "published_date": "2026-12-29",
+  "published_at": null,
+  "website_url": "https://iansnotes.com/zh/us-tech-export-controls-stock-valuations-zh/",
+  "website_urls": {
+    "zh": "https://iansnotes.com/zh/us-tech-export-controls-stock-valuations-zh/",
+    "en": "https://iansnotes.com/en/us-tech-export-controls-stock-valuations-en/"
+  },
+  "wordpress_post_ids": {
+    "zh": 11406,
+    "en": 11411
+  },
+  "facebook_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02zBx6RkmgckmuqPVLX1XGz5yJ2srwNZjoWiZkHdmG1g14ieGePhi1ZPm7BEkZ6s18l&id=61594601325929",
+  "linkedin_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543705861085601792/",
+  "variants": [
+    "full-article.html",
+    "article-en.html",
+    "article.txt",
+    "article-en.txt",
+    "linkedin-bilingual.txt",
+    "facebook-zh.txt",
+    "facebook-captions.txt"
+  ],
+  "version_mapping": "網站中英文取自正式頁面，圖檔改用相對路徑。社群文字保存發布交付版，LinkedIn 兩個標題的原生粗體另記於此。",
+  "tags": [
+    "NVIDIA",
+    "Anthropic",
+    "OpenAI",
+    "Google",
+    "DeepSeek",
+    "Moonshot AI",
+    "Zhipu AI",
+    "Claude",
+    "GPT",
+    "Gemini",
+    "Kimi",
+    "GLM",
+    "AI Policy",
+    "Export Controls",
+    "Model Distillation",
+    "Frontier Labs",
+    "Frontier Models",
+    "Open-weight Models",
+    "Capital Expenditure",
+    "AI Infrastructure Financing",
+    "Equipment Leasing"
+  ],
+  "tags_en": [
+    "NVIDIA",
+    "Anthropic",
+    "OpenAI",
+    "Google",
+    "DeepSeek",
+    "Moonshot AI",
+    "Zhipu AI",
+    "Claude",
+    "GPT",
+    "Gemini",
+    "Kimi",
+    "GLM",
+    "AI Policy",
+    "Export Controls",
+    "Model Distillation",
+    "Frontier Labs",
+    "Frontier Models",
+    "Open-weight Models",
+    "Capital Expenditure",
+    "AI Infrastructure Financing",
+    "Equipment Leasing"
+  ],
+  "website_published_at": {
+    "zh": "2026-12-29T23:04:01+08:00",
+    "en": "2026-12-29T23:04:06+08:00"
+  },
+  "website_modified_at": {
+    "zh": "2026-12-29T23:42:47+08:00",
+    "en": "2026-12-29T23:43:44+08:00"
+  },
+  "linkedin_published_at": "2026-12-29T23:53:52+08:00",
+  "facebook_published_at": "2026-12-29T22:05+08:00",
+  "images_by_language": {
+    "zh": [
+      "images/01-dario-amodei-wef-2026.jpg",
+      "images/02-china-ai-compute-export-controls.png",
+      "images/03-epoch-ai-2026-h1.png",
+      "images/04-openrouter-implementation.png",
+      "images/05-ai-cashflow.png"
+    ],
+    "en": [
+      "images/01-dario-amodei-wef-2026.jpg",
+      "images/02-export-controls-en.png",
+      "images/03-export-controls-en.png",
+      "images/04-export-controls-en.png",
+      "images/05-export-controls-en.png"
+    ]
+  },
+  "facebook_images_language": "zh",
+  "linkedin_images_language": "en"
+}

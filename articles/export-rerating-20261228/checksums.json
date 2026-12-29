@@ -1,0 +1,82 @@
+[
+  {
+    "file": "README.md",
+    "sha256": "c2f4b1098c34a089d0227c5600336000a5a41a1110d8dc4f9535f3b4bf21bc18"
+  },
+  {
+    "file": "article-en.html",
+    "sha256": "c26c746d44c0d47f9cb2181f496b1566fd458454b0180e24aaf2049c601eba8d"
+  },
+  {
+    "file": "article-en.txt",
+    "sha256": "bf01a4bb163a53ce64c2d3079a538c97e88ddb503d1a9d82130b86a6f0bfed5a"
+  },
+  {
+    "file": "article.txt",
+    "sha256": "528dd20be27a77f6a269dbd028d3e6ea412961f6f3345b5bb1dc9e52ac8b341c"
+  },
+  {
+    "file": "facebook-captions.txt",
+    "sha256": "20ede8fe3857d76b10f84a68f81317b4197534d147d2b5ab244ab757e5682bdd"
+  },
+  {
+    "file": "facebook-zh.txt",
+    "sha256": "bb12556e13f7e8b2e770fe9303c9d218b1c1be018c8b29cb8e77bd4e5cb32f0d"
+  },
+  {
+    "file": "full-article.html",
+    "sha256": "c241e00bb134bb486baa3f57a5af9562a668c4fe0f824e342ade00bfb36d2409"
+  },
+  {
+    "file": "images/01-dario-amodei-wef-2026.jpg",
+    "sha256": "f1871c9c0b29200d48c4a3086ee795991a3c16c4c60e43460d8cf664a838fa94"
+  },
+  {
+    "file": "images/02-china-ai-compute-export-controls.png",
+    "sha256": "e070f63d00b776c4710402581add0ad5146764a25b99fc43881f96693148ec64"
+  },
+  {
+    "file": "images/02-export-controls-en.png",
+    "sha256": "f164c37917bafb838aa8c300df2b46cd4875db91dcddf242ce08e350f147df64"
+  },
+  {
+    "file": "images/03-epoch-ai-2026-h1.png",
+    "sha256": "d80fda07f89925f3f3c04a8b2c5b5dd4c0bf2b097ed85a699b32c50742428f7c"
+  },
+  {
+    "file": "images/03-export-controls-en.png",
+    "sha256": "dc47eb989e5fc08812729ac073dcfa953ab9bb87bd6e4e2641985e2bc6d7266e"
+  },
+  {
+    "file": "images/04-export-controls-en.png",
+    "sha256": "e62877742c21347cd5b18ec1b421e0749151043cd9675da974eddd6442967857"
+  },
+  {
+    "file": "images/04-openrouter-implementation.png",
+    "sha256": "414bc2a3e98b9913025319d960ad8029a1b70abe0a2177c7b65c5410e0a32a60"
+  },
+  {
+    "file": "images/05-ai-cashflow.png",
+    "sha256": "669c58159f788fef86e8162957945dc0fb5de1b544687ead95f9a588c4846bf5"
+  },
+  {
+    "file": "images/05-export-controls-en.png",
+    "sha256": "efd85f33fb8a82482d482879d5b8c8cdc4672dfef8d50ba94a9c23d37851dc7c"
+  },
+  {
+    "file": "index.html",
+    "sha256": "5a9532a65dad1ba83cbaeb97dc3304e3e71ff4beb1fcd017af63034e130c54b9"
+  },
+  {
+    "file": "linkedin-bilingual.txt",
+    "sha256": "9a0e1c72064831cb31b6071426fdf4001101bfee520a97e152ac82712b977945"
+  },
+  {
+    "file": "publication.json",
+    "sha256": "8d481aa01c297349efee8d08a9781032fb06e6266d432ed59da1e579648c5239"
+  },
+  {
+    "file": "sources.md",
+    "sha256": "cd8323c5a11d4f1aca34046b0a9d79061efb8acdda5349c9d4f4394f423582d6"
+  }
+]

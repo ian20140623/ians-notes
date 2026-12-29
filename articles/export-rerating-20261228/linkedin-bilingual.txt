@@ -1,0 +1,27 @@
+Could U.S. Tech Export Controls Actually Raise Tech Stock Valuations?
+
+On December 27, 2026, President Trump said he was unwilling to sign the Export Control Modernization Act of 2026, which Congress had just passed, but he wouldn’t veto it either. The Associated Press reported that the bill was still expected to become law on January 1, 2027.
+
+The U.S. keeps tightening controls on technology exports to China. Washington already had a say in which AI chips Chinese companies could buy and how many. Now it wants a say in how much computing power they can rent overseas, too.
+
+By December 28, 2026, the Philadelphia Semiconductor Index had fallen 32.9% from its record closing high. Taiwan’s benchmark index was down 24.0% from its peak, Japan’s Nikkei was down 17.2%, and the Korean stock market was down 43.6%.
+
+If Chinese companies can buy fewer chips and rent less compute, doesn’t that mean less business for chipmakers and server manufacturers?
+
+I see it a little differently. This round of export controls could actually lead investors to put higher valuations on tech stocks, particularly hardware stocks.
+
+Read more: https://iansnotes.com/en/us-tech-export-controls-stock-valuations-en/
+
+美國的科技出口管制，會不會反而讓科技股的評價上升？
+
+2026/12/27，川普表示，他不願意簽署美國國會日前通過的《2026 年出口管制現代化法案》，但也不會否決。根據美聯社報導，這項法案預計仍將於 2027/01/01 正式成為法律。
+
+美國一再加強對中國的科技出口管制。原來限制中國業者可以買到什麼樣的 AI 晶片、可以買多少，現在連中國業者到海外租算力也要管了。
+
+截至 2026/12/28，從各自的歷史收盤高點算起，美國費城半導體指數已經跌了 32.9%，台灣加權指數跌了 24.0%，日本日經指數跌了 17.2%，韓國股市更是跌了 43.6%。
+
+如果中國業者能買的晶片少了，能租的算力也少了，對賣晶片、做伺服器的廠商來說，生意不就變少了嗎？
+
+但我卻有不同的想法。這一波出口管制，反而有可能讓科技股的評價上升，特別是硬體相關類股。
+
+閱讀全文：https://iansnotes.com/zh/us-tech-export-controls-stock-valuations-zh/

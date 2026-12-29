@@ -1,0 +1,313 @@
+Could U.S. Tech Export Controls Actually Raise Tech Stock Valuations?
+
+1 Could tighter export controls give investors more confidence in AI?
+
+On December 27, 2026, President Trump said he was unwilling to sign the Export Control Modernization Act of 2026, which Congress had just passed, but he wouldn’t veto it either. The Associated Press reported that the bill was still expected to become law on January 1, 2027.
+
+The U.S. keeps tightening controls on technology exports to China. Washington already had a say in which AI chips Chinese companies could buy and how many. Now it wants a say in how much computing power they can rent overseas, too.
+
+By December 28, 2026, the Philadelphia Semiconductor Index had fallen 32.9% from its record closing high. Taiwan’s benchmark index was down 24.0% from its peak, Japan’s Nikkei was down 17.2%, and the Korean stock market was down 43.6%.
+
+If Chinese companies can buy fewer chips and rent less compute, doesn’t that mean less business for chipmakers and server manufacturers?
+
+I see it a little differently. This round of export controls could actually lead investors to put higher valuations on tech stocks, particularly hardware stocks.
+
+Why?
+
+The big U.S. tech companies are all competing for the technological lead. AI investment is unlikely to slow much, and capital spending will be hard to bring down. So the more popular AI applications become, the tighter cash flow gets and the more lenders worry about the credit risk that comes with all that investment.
+
+To restore confidence in financial markets, the key question is whether companies can earn more from the computing capacity they’ve built.
+
+What does restricting China’s access to compute have to do with how much money U.S. companies can make from theirs?
+
+If U.S. frontier labs can make money only on their flagship models while Chinese open-weight models take the rest of the business, the labs may still fall short of the cash they need to develop the next generation.
+
+The U.S. government is working hard to restrict Chinese companies’ access to compute. At the same time, the leading U.S. AI labs are stepping up efforts to stop Chinese companies from distilling their models without permission.
+
+Exhibit 1 | Anthropic CEO Dario Amodei
+
+At “The Day After AGI”, a World Economic Forum discussion in Davos, Switzerland, on January 20, 2026, Amodei reiterated his view that the U.S. should refrain from selling advanced AI chips to China. Photo © 2026 World Economic Forum | CC BY-NC-SA 4.0 | Original photograph, unchanged.
+
+2 How are the Commerce Department and Congress limiting the growth of China’s computing capacity?
+
+Looking through Reuters’ overview of the measures, most of what Washington is doing amounts to tightening existing policies. There were already plenty of restrictions. Much of the latest effort goes toward closing gaps that came to light as officials tried to enforce them.
+
+So what has actually changed? How much will it affect China’s ability to add computing capacity?
+
+The new rules that the Commerce Department’s Bureau of Industry and Security (BIS) announced in November are already in effect. As for the Export Control Modernization Act of 2026 (S.6088), which Congress passed in December, Trump said on December 27 that he would neither sign nor veto it. As of December 28, 2026, the bill had yet to become law. Some measures will also require detailed rules from Commerce.
+
+Exhibit 2 | How the U.S. limits China’s access to AI compute
+
+2.1 Congress moves to put a cap on AI chip sales into law. The immediate impact may be limited.
+
+Take Nvidia’s H200. On January 15, 2026, BIS amended its export rules for chips including the H200. License applications for sales to China, previously subject to a presumption of denial, could now be reviewed case by case if they met certain conditions.
+
+One condition was a 50% cap. The January rule used total processing performance (TPP) to calculate the limit. For a single chip model like the H200, shipments to China and Macao combined could amount to at most half the cumulative shipments for domestic use in the U.S. at the time of application.
+
+Even when it comes to chips from the previous generation, Washington wants to limit how many China can buy to narrow the compute gap by sheer volume.
+
+At a congressional hearing on January 14, 2026, Michael Kratsios, director of the White House Office of Science and Technology Policy, said the U.S. would keep limits in place on how many H200s China could buy.
+
+In December, Congress wrote the 50% cap into the AI OVERWATCH provisions of S.6088. The bill counts the number of chips shipped for each model.
+
+For the same H200, then, the ceiling is still 50%. What changes is who sets it. The limit started the year as an administrative rule. Once the bill becomes law, raising that ceiling would generally require another act of Congress.
+
+The bill also allows Commerce to deny applications for shipments to mainland China of chips that meet a higher performance threshold. For certain chips that could still qualify, Commerce would have to submit the application details to the relevant congressional committees at least 15 days before approval.
+
+Yet Nvidia’s latest quarterly filing shows that even after the U.S. authorized H200 sales to China, Chinese government restrictions meant that only a small fraction shipped. By November, Nvidia had announced it was halting H200 shipments to China.
+
+So as far as direct purchases of AI chips from the U.S. are concerned, the near-term impact of this legislation may be fairly limited.
+
+2.2 Shipping chips through third countries and renting compute abroad
+
+Chinese companies have other ways to get computing capacity. It’s worth separating two cases. In one, the chips travel through another country on their way to China. In the other, the chips stay in a data center overseas and a Chinese company rents the compute.
+
+2.2.1 Five countries face new export licensing requirements
+
+Under BIS rules, as of November 19, 2026, exports of certain advanced computing chips and products containing them to Singapore, Malaysia, Indonesia, Thailand and Brazil generally require a license. The U.S. government reviews each application before the shipment can go ahead.
+
+An exception can apply when the ultimate consignee, the end user or their ultimate parent company is headquartered in the U.S. and the reporting requirements are met.
+
+2.2.2 Keeping chips from reaching China through third countries
+
+If selling a chip to China requires U.S. authorization, routing the shipment through a third country still requires that authorization.
+
+On November 23, 2026, BIS added seven entities, including Megaspeed, to the Entity List. Anyone selling Megaspeed an item subject to the U.S. Export Administration Regulations now needs a license, and applications face a presumption of denial. On December 18, BIS added another 47 entities.
+
+According to the charges Singapore police announced on December 28, 2026, Megaspeed allegedly conspired to illegally transfer 576 servers containing Nvidia chips. The announcement alone doesn’t establish whether the servers ever reached China.
+
+The Chip Security provisions Congress passed on December 21, 2026, give Commerce one year from enactment to act on a technical assessment and require safeguards to detect illegal diversion of covered chips.
+
+How do you check where a chip went after it was sold?
+
+Nvidia, for one, announced on November 30, 2026 that it would require neocloud providers outside the U.S. to use Fleet Intelligence. During a BIS inspection, providers could use the tool to verify each GPU’s identity and location and see whether the chips were still where the original license allowed them to be.
+
+2.2.3 Restricting access to compute at data centers in third countries
+
+Under BIS’s explanation of the existing rules, controls could already apply if a Chinese company effectively paid for the servers in an overseas data center or remotely used more than half the facility’s computing capacity.
+
+Washington has now added an absolute threshold. A Chinese company renting less than half a data center’s capacity could still trigger a licensing requirement.
+
+Starting November 19, 2026, data centers outside the U.S. generally need a license if the combined compute they supply using controlled chips to customers in restricted markets, including China, exceeds 12 million TPP. Interconnected facilities that allocate capacity jointly have to count it together.
+
+BIS explained on December 1, 2026 that qualifying existing services have a 90-day grace period. Providers need authorization by February 17, 2027, to continue those services. Services that began after November 19, 2026, get no grace period.
+
+For Chinese AI developers, keeping the computing capacity they already rent and securing additional capacity are two separate questions.
+
+2.2.4 Renting compute in the U.S. slipped through the cracks. Washington is moving to close the gap.
+
+John Moolenaar, chairman of the House Select Committee on China, made a striking observation in a December 13, 2026, letter to the commerce secretary. The same Chinese company that couldn’t rent compute in Malaysia might be able to rent it in Virginia.
+
+As the U.S. law firm Gibson Dunn explains, when a Chinese company rents remote access to a server in the U.S., the chips themselves stay in the country. That arrangement appears to fall outside the scope of the November rule.
+
+The Center for Technology and Statecraft, a U.S. think tank, estimates that data centers inside the U.S. supply about 13% of the compute Chinese companies access remotely from abroad.
+
+On December 16, 2026, Commerce sent a new rule to the White House for review that would restrict access to U.S. data centers by users in countries of concern, including China. As of December 28, the details had yet to be released.
+
+The bill Congress passed in December also directs Commerce to issue licensing rules for remote access to controlled chips within 60 days of enactment. The provision doesn’t limit the requirement to chips installed outside the U.S. We’ll have to wait for Commerce to publish the details to see where it sets the compute threshold.
+
+The irony is that renting compute directly in the U.S. turned out to be a loophole for Chinese companies. Much of the policy is still being drafted or has yet to be announced, but Washington is clearly tightening the rules here, too.
+
+2.3 Restrictions on equipment could slow China’s own AI chip production
+
+As for producing AI chips in China, the U.S. has long restricted exports of advanced semiconductor manufacturing equipment to China.
+
+The MATCH provisions that Congress passed call for a review of equipment including immersion deep ultraviolet (DUV) lithography systems and certain advanced packaging tools. They also call on Washington to coordinate with the Netherlands, Japan and other equipment suppliers on common controls. If those talks fail, the U.S. intends to extend its own restrictions to equipment from those countries.
+
+Limiting exports of new equipment affects how fast Chinese fabs can expand. If a manufacturer also needs a license to service equipment already running at certain Chinese fabs, a denied license could affect existing capacity.
+
+The Dutch government has publicly opposed U.S. demands that it change its export control policy. On December 22, 2026, ASML said that it was concerned about its ability to honor service contracts in China, though the congressional vote had no immediate effect on its operations.
+
+2.4 Even counting rented capacity abroad, the U.S. still has roughly an order of magnitude more compute
+
+Direct purchases from the U.S. already faced plenty of restrictions. The impact on China’s domestic production will depend in part on how talks with the Netherlands and Japan go. So how much of the compute available to Chinese companies today do they rent overseas?
+
+In December 2026, the Center for Technology and Statecraft (CTS), the U.S. think tank mentioned earlier, published an assessment of U.S. and Chinese AI computing capacity. One of the authors, Saif Khan, served as director for technology and national security on the National Security Council under President Biden. He was also one of the principal architects of U.S. controls on semiconductor manufacturing equipment exports to China.
+
+By CTS’s estimate, at the end of 2026, Chinese companies rented about a third of their available compute from overseas. Roughly half of that rented capacity could fall under the new remote access rule announced in November.
+
+That works out to about one-sixth of their total compute. Some data centers may get licenses, and Chinese companies may switch to other providers. The actual near-term reduction could be smaller.
+
+How much additional capacity Chinese companies will be able to secure overseas in 2027 is a question the year-end figures for 2026 can’t answer.
+
+CTS estimates that at the end of 2026, AI chips installed in the U.S. provided about 11 times the compute of those installed in China. Count capacity by who uses it instead, and even after including compute Chinese companies rent overseas, U.S. companies still have access to roughly eight times as much.
+
+2.5 Could restrictions on Chinese demand leave the world with too much AI hardware?
+
+If the rules suppress demand from companies across Greater China and Southeast Asia, could the supply of AI hardware exceed demand?
+
+Let’s look at how much computing capacity went to China and to the five countries covered by the new U.S. export restrictions.
+
+According to Epoch AI, worldwide additions in the first half of 2026 were equivalent to roughly 10.1 million Nvidia H100s. The U.S. alone accounted for 75.0%.
+
+Exhibit 3 | The U.S. accounted for 75.0% of new AI compute worldwide in the first half of 2026
+
+What about China? Even including chips it produced domestically, China added just 9.8% as much compute as the U.S., or about a tenth.
+
+That’s consistent with the CTS estimates. Whether we look at installed capacity or additions in the first half of 2026, the U.S. and China are roughly an order of magnitude apart.
+
+Singapore, Malaysia, Indonesia, Thailand and Brazil together accounted for 4.4% of global additions. Add China to those five and the total still comes to just 15.7% of what the U.S. added, or about one-sixth.
+
+As noted earlier, Washington hasn’t banned all shipments to those countries. Under the new Commerce Department rule, exporters generally have to obtain a license first. Each application gets an individual review, and approved sales can go ahead.
+
+And a chip shipped to one of the five countries may well serve a local customer. Shipment destinations alone tell us very little about how much capacity Chinese companies actually rent there.
+
+As for the risk of a global glut of AI hardware, I’m not too worried.
+
+Imagine a beef noodle shop with ten seats and 55 people waiting outside. Five people leave. With 50 still in line, the owner is just as busy. When you already have more customers than you can serve, having even more of them makes little difference to how many bowls you sell.
+
+The latest earnings calls from AWS and Oracle suggest that demand for compute remains very strong. Even if the U.S. further limits China’s access, demand for hardware worldwide will probably still exceed supply.
+
+The picture could look different from one region to the next. In Asia in particular, there may be excess capacity in the short term.
+
+For example, Reuters, citing the Financial Times on November 4, 2026, reported that under pressure from the Trump administration, Oracle had canceled a five-year deal worth about $7 billion with Tencent. Tencent had planned to rent capacity equivalent to about 100,000 AI chips across several Oracle data centers in Southeast Asia.
+
+On its December earnings call, Oracle confirmed that the new U.S. export controls had led it to cancel some contracts. We can’t confirm whether the Tencent order was among them. Oracle did say that demand was strong enough for new orders to replace the full value of the canceled business by early December.
+
+Liquid Compute, a marketplace for renting computing capacity, reported that providers in Asia Pacific put 5,344 GPUs’ worth of capacity on the platform in the 19 days from November 16 to December 4, 2026. On a weekly basis, that was about ten times the average between October 1 and November 15. One figure stands out. Taiwan alone accounted for 52.7% of the capacity offered.
+
+3 Can efforts to prevent model distillation help U.S. frontier labs hold on to the market beyond flagship models?
+
+3.1 Who did China’s models learn from?
+
+Let’s go back to China. Given the gap in computing resources between the two countries, distillation may already have been one of the main ways Chinese developers trained their models.
+
+In a study released on December 18, 2026, Epoch AI compared how 131 models wrote scientific papers, legal articles, short stories and Python code.
+
+Most models wrote much like their own predecessors. ByteDance’s Seed 2.1 Turbo, for instance, most closely resembled the company’s own Doubao Seed 1.6.
+
+But two of the strongest open-weight models, Kimi K3 and GLM-5.3, both wrote more like Anthropic’s Claude Fable 5 than they did their own predecessors. Those two models had taken the top two spots among open-weight models in Artificial Analysis’s September 2026 evaluation.
+
+Now consider a case Anthropic disclosed in September 2026. According to Anthropic’s investigation, Moonshot AI, the developer of Kimi, routed nearly 300,000 customer queries to Claude in just ten days. Customers thought Kimi was answering. In fact, Claude was. Anthropic said Moonshot also saved some of those conversations and extracted reasoning traces to train its own models.
+
+Most of the queries in Anthropic’s account went to Claude Opus, however. The resemblance between Kimi K3 and Claude Fable 5 alone can’t establish that Moonshot distilled Kimi K3 from Fable 5 or tell us whether it had permission.
+
+3.2 How are the three major U.S. labs trying to prevent unauthorized distillation?
+
+Anthropic, OpenAI and Google have all stepped up their efforts.
+
+There’s a joke making the rounds on WeChat in China.
+
+It’s three in the morning in a village in Burundi. A woman in her fifties who’s never been to school is still awake, writing code with Claude Code. She’s written three lines of code, typed dozens of pages in simplified Chinese and used five million tokens.
+
+Half a world away in San Francisco, someone at Anthropic stares at the logs for a long time. Could Wakanda, the country in Black Panther, actually exist?
+
+The account belongs to the woman. The person writing the code is probably an engineer in an office in Shenzhen. The story goes that some people travel from China to Africa, pay locals to open Claude accounts, then resell those accounts to users in China.
+
+I can’t say whether that actually happened. But the fact that the joke caught on says something about how hard it’s getting to use Anthropic’s Claude in China. In a June 26, 2026, report, WIRED interviewed engineers at several Chinese tech companies who said they still preferred Claude to domestic models for coding. Yet users on Chinese social media frequently complain that even with a foreign mobile number, an international payment service and a VPN, their Claude accounts can disappear without warning.
+
+So how does Anthropic tell a customer who’s writing code from someone who’s distilling Claude?
+
+On February 23, 2026, Anthropic described one intermediary that managed more than 20,000 accounts and mixed prompts intended for distillation in with ordinary customer requests.
+
+In experiments Anthropic reported on October 12, 2026, researchers trained another model on solutions from Claude Opus 4.8. With the full reasoning traces, the new model solved 80.4% of the problems on a software bug-fixing test. When the training data included only summaries of the reasoning, the success rate dropped to 71.8%.
+
+One of Anthropic’s earliest measures was to provide only reasoning summaries. Some users then asked Claude to translate its full reasoning into another language. Anthropic now blocks those requests, too. Users may still be charged even if they get no answer. Repeated attempts can result in restrictions or account suspension.
+
+Anthropic estimates that after it introduced the new detection system, the number of Claude reasoning tokens that distillers extracted from its own platform fell by 90% to 99%.
+
+On September 30, 2026, OpenAI disclosed that some users had moved encrypted reasoning records from one conversation to another and asked the model to write out the contents. OpenAI believes one core group involved was linked to Moonshot AI, the Chinese company behind Kimi.
+
+On November 20, 2026, OpenAI explained that when someone using GPT-6.2 Astra edits an earlier prompt, the system deletes the reasoning records generated after that prompt. Even switching to an older model won’t bring them back.
+
+In OpenAI’s internal tests, the average success rate of attempts to extract reasoning from previous turns fell from 54% with GPT-6 Astra to 0.2% with GPT-6.2 Astra.
+
+On December 2, 2026, The Information reported, citing people familiar with the matter, that as Anthropic and OpenAI tightened their defenses, many Chinese developers turned their attention to distilling Gemini 4.
+
+On September 8, 2026, Google said that some distillation campaigns involved more than 100 million prompts each. According to section 4.1 of Google’s December safety report on Gemini Titanium, Google checks prompts and responses in real time. Access to raw reasoning records requires special authorization. Google is also gradually tying the “thought signatures” Gemini uses to pick up earlier reasoning to the original account or organization.
+
+All three major U.S. labs have been putting more effort into preventing unauthorized distillation. That makes it increasingly difficult for Chinese developers to improve their own models by distilling U.S. models.
+
+3.3 On OpenRouter, Chinese models remain highly competitive
+
+OpenRouter lets developers use hundreds of AI models through a single API. A developer who already uses Claude through OpenRouter can try DeepSeek today without having to integrate another provider’s API.
+
+That gives users a good reason to shop around for the best performance for their money. OpenRouter currently handles about 2% of tokens worldwide, making it a useful place to see how customers weigh cost against performance.
+
+Take OpenRouter’s 30-day figures, which I checked on December 29, 2026. In just one category of coding work, “Implementation,” five models ranked in the top ten for both usage and spending.
+
+Exhibit 4 | Shares of usage and spending on OpenRouter for implementation tasks over the past 30 days
+
+DeepSeek accounts for an enormous amount of usage. Two versions of V4.1 Flash alone accounted for more than half the tokens, yet less than a tenth of what users spent.
+
+With Claude Opus 5.5 and Gemini 4 Neon, the pattern was almost the reverse. Together they accounted for less than 4% of usage but close to a quarter of spending.
+
+Moonshot’s Kimi K3.1 Pro is particularly interesting. Its share of usage was below 3%, yet it attracted 13% of spending, just over two percentage points behind Claude Opus 5.5.
+
+So if the frontier labs can take some of that usage back from Chinese open-weight models, they still have considerable room to grow their own volumes.
+
+3.4 Can China’s open-weight models keep catching up as fast as they have?
+
+Even if Chinese developers can no longer distill U.S. frontier models, they can still generate training data with their own models or other open-weight models.
+
+Can they catch up as fast that way?
+
+On July 15, 2026, Tarun Chhabra, Anthropic’s head of national security policy, told the Aspen Security Forum that U.S. frontier models were then about six to nine months ahead of China’s on average. He estimated that without the earlier distillation of U.S. frontier models, the lead might have been 12 to 18 months.
+
+How do DeepSeek’s own researchers see it?
+
+According to The Information, DeepSeek researchers estimated in internal discussions in October 2026 that if they lost all ability to distill U.S. frontier models, the gap between the best U.S. and Chinese models could grow from three to six months at the time to nine months.
+
+On November 18, 2026, Tencent President Martin Lau said on the company’s third-quarter earnings call that constraints on compute would affect model training. The next version of Hunyuan could take longer to release.
+
+On November 26, 2026, Reuters reported that new models from Zhipu and Moonshot were facing delays.
+
+People familiar with the matter said Zhipu’s GLM-5.5, originally slated for November, had fallen behind schedule in part because U.S. labs were getting better at preventing distillation. A senior Zhipu executive subsequently denied that the release had been delayed.
+
+Moonshot released Kimi K2 in July 2025, K2.5 in January 2026 and K3 in July. Both intervals were exactly six months. According to Reuters, Moonshot estimated internally that losing all access to overseas compute could stretch the interval from six months to a year or more. Kimi K4 might have to wait until mid-2027.
+
+The gap in release timing between U.S. and Chinese models will be worth watching. If these Chinese companies do start taking longer to develop new models, that would be a sign that U.S. hardware export controls and the labs’ measures against distillation are beginning to have an effect.
+
+3.5 Can frontier labs hold on to the market beyond flagship models?
+
+For frontier labs, the business they do outside their flagship models is also an important source of cash flow.
+
+Companies give AI a huge volume of work every day. Only some of those tasks need a flagship model. A lab’s workhorse models cost considerably less and can handle high volumes of routine tasks, even if they fall short of the flagship in performance. If customers like those models and the lab’s lightweight offerings, the combination of steady prices and high usage can generate considerable cash flow.
+
+If open-weight models perform just as well for less money, on the other hand, frontier labs could lose customers and have to cut prices to keep the ones they have. That puts pressure on both price and volume.
+
+If Chinese developers can add only limited computing capacity and distillation becomes harder, improvements in Chinese open-weight models could slow. That would give the frontier labs’ workhorse and lightweight models a chance to build a bigger advantage. Even before market share recovers, less pressure to cut prices could help cash flow.
+
+Take OpenAI’s GPT-6.2 Sol and Kimi K3.1 Pro, an open-weight model from China. Their published API rates are identical. Yet Sol scored higher on a broad benchmark and cost only about a quarter as much per problem.
+
+Both charge $2 per million input tokens and $10 per million output tokens. At the same price per token, two models can still use very different numbers of tokens to complete the same task.
+
+On the Artificial Analysis Intelligence Index, with reasoning effort set to the maximum for both models, GPT-6.2 Sol scored 54 and cost an average of $1.14 per problem. Kimi K3.1 Pro scored 43 and averaged $4.55.
+
+As the OpenRouter figures show, Chinese open-weight models remain highly competitive. A broad benchmark won’t necessarily reflect what every customer does with a model. Some customers may also be unaware of how much the U.S. models have improved.
+
+If frontier labs can achieve a similar cost or performance advantage across most tasks, they could win more usage without lowering their published API rates. That could make a substantial difference to their cash flow.
+
+4 How could Nvidia’s move into leasing help cash flow across the AI industry?
+
+In Nvidia Retains Equipment Ownership. Can It Start a Compute Financing Flywheel?, published on December 13, 2026, I wrote that to comply with U.S. export controls, Nvidia planned to retain ownership of Vera Rubin systems after delivering them to certain cloud providers overseas. That could move Nvidia much further into the leasing business.
+
+Since then, Bloomberg has reported on the leasing terms Nvidia proposed to overseas cloud providers. Of the hourly rent a cloud provider charges a customer for each GPU, roughly the first $5 would go to Nvidia. The provider would keep the portion between $5 and $8. The two would split anything above $8. Those terms are still under negotiation. Bloomberg also reported that Nvidia is considering extending the arrangement to some data centers in the U.S.
+
+In a No Priors interview on December 22, 2026, Jensen Huang said Nvidia would essentially switch from selling that equipment outright to renting it out. He explained that retaining ownership would lower the amount of capital partners need to build large-scale AI infrastructure and give Nvidia more time to earn a return on the compute.
+
+Consider a 1 GW Vera Rubin deployment. According to Bernstein’s December 18, 2026, estimates, as reported by Anue, an outright sale would generate about $24.07 billion in after-tax contribution profit for Nvidia. Suppose Nvidia kept the equipment, utilization averaged 80% and the first-year rental rate was $15.85 per GPU-hour. The present value of five years of free cash flow would be about $52.12 billion, or 2.17 times the after-tax contribution profit on an outright sale. The actual economics depend on rental rates and utilization, of course.
+
+Cloud service providers (CSPs), especially neoclouds, ordinarily have to raise a large sum to buy servers up front. The revenue starts coming in only after the capacity goes live. If Nvidia puts up the money and retains ownership, the cloud provider can give Nvidia a share of the rent as it comes in. That reduces the amount the provider has to raise at the outset.
+
+So even if the AI industry as a whole can barely bring down its capital spending, who puts up the money and when they have to pay makes a big difference. How much of the benefit reaches the frontier labs renting that capacity will depend on the rates and payment terms they negotiate with cloud providers.
+
+If this leasing model catches on, it could also help improve cash flow across the AI industry.
+
+5 Would that lead to higher valuations for tech stocks?
+
+Back to the question at the beginning. If the U.S. restricts exports of advanced chips and compute, why might investors put a higher valuation on hardware stocks?
+
+The examples we’ve looked at show that the race among cloud providers is still very much on. Demand for AI compute is exceptionally strong. So why are financial markets still so worried about how much money companies can make from all that capacity?
+
+Everyone can see the revenue AI is bringing in. But after companies spend all that money on compute, will they generate enough cash?
+
+That’s the curse of success for AI applications. Demand is growing at an unprecedented pace. Meeting it means putting up even more money for compute, and the resulting strain on cash flow keeps investors questioning the economics.
+
+If the U.S. can limit how much additional compute Chinese companies obtain, and if frontier labs can effectively prevent unauthorized distillation by Chinese developers, the labs could win more business for their non-flagship models. That could increase free cash flow and ease investors’ doubts about the returns on AI infrastructure.
+
+If Nvidia also moves toward leasing, cloud providers won’t have to put up as much money for equipment before they start collecting rent. That, too, would help their cash flow.
+
+If those developments work in the industry’s favor, the curse of success could ease. Investors would have more confidence that cloud providers can keep investing in compute and placing orders with hardware suppliers. And that’s how U.S. restrictions on exports of advanced chips and compute could end up supporting higher valuations for hardware stocks.
+
+Exhibit 5 | Model competition, financing compute and investor confidence in AI
