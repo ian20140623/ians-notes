@@ -2,6 +2,35 @@
   "schema_version": 1,
   "zh": [
     {
+      "id": 11406,
+      "slug": "us-tech-export-controls-stock-valuations-zh",
+      "title": "美國的科技出口管制，會不會反而讓科技股的評價上升？",
+      "url": "https://iansnotes.com/zh/us-tech-export-controls-stock-valuations-zh/",
+      "tags": [
+        "NVIDIA",
+        "Anthropic",
+        "OpenAI",
+        "Google",
+        "DeepSeek",
+        "Moonshot AI",
+        "Zhipu AI",
+        "Claude",
+        "GPT",
+        "Gemini",
+        "Kimi",
+        "GLM",
+        "AI Policy",
+        "Export Controls",
+        "Model Distillation",
+        "Frontier Labs",
+        "Frontier Models",
+        "Open-weight Models",
+        "Capital Expenditure",
+        "AI Infrastructure Financing",
+        "Equipment Leasing"
+      ]
+    },
+    {
       "slug": "space-chip-thermal",
       "title": "太空散熱，非得讓晶片更熱嗎？",
       "url": "https://iansnotes.com/zh/space-chip-thermal/",
@@ -203,6 +232,35 @@
     }
   ],
   "en": [
+    {
+      "id": 11411,
+      "slug": "us-tech-export-controls-stock-valuations-en",
+      "title": "Could U.S. Tech Export Controls Actually Raise Tech Stock Valuations?",
+      "url": "https://iansnotes.com/en/us-tech-export-controls-stock-valuations-en/",
+      "tags": [
+        "NVIDIA",
+        "Anthropic",
+        "OpenAI",
+        "Google",
+        "DeepSeek",
+        "Moonshot AI",
+        "Zhipu AI",
+        "Claude",
+        "GPT",
+        "Gemini",
+        "Kimi",
+        "GLM",
+        "AI Policy",
+        "Export Controls",
+        "Model Distillation",
+        "Frontier Labs",
+        "Frontier Models",
+        "Open-weight Models",
+        "Capital Expenditure",
+        "AI Infrastructure Financing",
+        "Equipment Leasing"
+      ]
+    },
     {
       "slug": "space-chip-thermal-en",
       "title": "Do Space Chips Have to Run Hotter?",

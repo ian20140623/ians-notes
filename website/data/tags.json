@@ -22,12 +22,24 @@
       "label": "AI Inference"
     },
     {
+      "id": "ai-infrastructure-financing",
+      "label": "AI Infrastructure Financing"
+    },
+    {
       "id": "ai-pc",
       "label": "AI PC"
     },
     {
+      "id": "ai-policy",
+      "label": "AI Policy"
+    },
+    {
       "id": "amd",
       "label": "AMD"
+    },
+    {
+      "id": "anthropic",
+      "label": "Anthropic"
     },
     {
       "id": "apple",
@@ -58,6 +70,10 @@
       "label": "Cisco"
     },
     {
+      "id": "claude",
+      "label": "Claude"
+    },
+    {
       "id": "codex",
       "label": "Codex"
     },
@@ -74,8 +90,20 @@
       "label": "Data Centers"
     },
     {
+      "id": "deepseek",
+      "label": "DeepSeek"
+    },
+    {
       "id": "elon-musk",
       "label": "Elon Musk"
+    },
+    {
+      "id": "equipment-leasing",
+      "label": "Equipment Leasing"
+    },
+    {
+      "id": "export-controls",
+      "label": "Export Controls"
     },
     {
       "id": "f-ram",
@@ -86,12 +114,20 @@
       "label": "Foundry"
     },
     {
+      "id": "frontier-labs",
+      "label": "Frontier Labs"
+    },
+    {
       "id": "frontier-models",
       "label": "Frontier Models"
     },
     {
       "id": "gaia",
       "label": "GAIA"
+    },
+    {
+      "id": "gemini",
+      "label": "Gemini"
     },
     {
       "id": "genie",
@@ -104,6 +140,18 @@
     {
       "id": "glass-fiber-fabric",
       "label": "Glass Fiber Fabric"
+    },
+    {
+      "id": "glm",
+      "label": "GLM"
+    },
+    {
+      "id": "google",
+      "label": "Google"
+    },
+    {
+      "id": "gpt",
+      "label": "GPT"
     },
     {
       "id": "gpu-economics",
@@ -128,6 +176,10 @@
     {
       "id": "isaac-gr00t",
       "label": "Isaac GR00T"
+    },
+    {
+      "id": "kimi",
+      "label": "Kimi"
     },
     {
       "id": "linux",
@@ -170,6 +222,14 @@
       "label": "Mergers & Acquisitions"
     },
     {
+      "id": "model-distillation",
+      "label": "Model Distillation"
+    },
+    {
+      "id": "moonshot-ai",
+      "label": "Moonshot AI"
+    },
+    {
       "id": "msap",
       "label": "mSAP"
     },
@@ -192,6 +252,10 @@
     {
       "id": "open-source",
       "label": "Open Source"
+    },
+    {
+      "id": "open-weight-models",
+      "label": "Open-weight Models"
     },
     {
       "id": "openai",
@@ -300,6 +364,10 @@
     {
       "id": "zhen-ding",
       "label": "Zhen Ding 臻鼎"
+    },
+    {
+      "id": "zhipu-ai",
+      "label": "Zhipu AI"
     }
   ],
   "groups": [
@@ -317,7 +385,12 @@
         "Infineon",
         "Cisco",
         "Unimicron 欣興",
-        "Zhen Ding 臻鼎"
+        "Zhen Ding 臻鼎",
+        "Anthropic",
+        "Google",
+        "DeepSeek",
+        "Moonshot AI",
+        "Zhipu AI"
       ]
     },
     {
@@ -421,7 +494,15 @@
         "Genie",
         "GWM-1",
         "V-JEPA 2",
-        "GAIA"
+        "GAIA",
+        "Claude",
+        "GPT",
+        "Gemini",
+        "Kimi",
+        "GLM",
+        "Model Distillation",
+        "Frontier Labs",
+        "Open-weight Models"
       ]
     },
     {
@@ -430,7 +511,9 @@
         "Mergers & Acquisitions",
         "Capital Expenditure",
         "Trade Policy",
-        "GPU Economics"
+        "GPU Economics",
+        "AI Infrastructure Financing",
+        "Equipment Leasing"
       ]
     },
     {
@@ -444,6 +527,13 @@
         "Thermal Cycling",
         "Temperature Gradient",
         "Elon Musk"
+      ]
+    },
+    {
+      "name": "企業治理與政策 Corporate Governance & Policy",
+      "tags": [
+        "Export Controls",
+        "AI Policy"
       ]
     }
   ]
