@@ -20,7 +20,7 @@ To restore confidence in financial markets, the key question is whether companie
 
 What does restricting China’s access to compute have to do with how much money U.S. companies can make from theirs?
 
-If U.S. frontier labs can make money only on their flagship models while Chinese open-weight models take the rest of the business, the labs may still fall short of the cash they need to develop the next generation.
+If U.S. frontier labs can make money only on their flagship models while Chinese open-weight models take the rest of the business, the labs’ cash flow could still be quite tight.
 
 The U.S. government is working hard to restrict Chinese companies’ access to compute. At the same time, the leading U.S. AI labs are stepping up efforts to stop Chinese companies from distilling their models without permission.
 

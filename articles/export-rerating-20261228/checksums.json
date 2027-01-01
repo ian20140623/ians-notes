@@ -5,15 +5,15 @@
   },
   {
     "file": "article-en.html",
-    "sha256": "c26c746d44c0d47f9cb2181f496b1566fd458454b0180e24aaf2049c601eba8d"
+    "sha256": "d6d118376a11568d7a5987a431641bed56abf5576bd56eaf060a77cd3b1ed04d"
   },
   {
     "file": "article-en.txt",
-    "sha256": "bf01a4bb163a53ce64c2d3079a538c97e88ddb503d1a9d82130b86a6f0bfed5a"
+    "sha256": "072188360f0cb78a7b2e0eb4027528cb55ed88fe7c793cba0abefa50dbd03ed8"
   },
   {
     "file": "article.txt",
-    "sha256": "528dd20be27a77f6a269dbd028d3e6ea412961f6f3345b5bb1dc9e52ac8b341c"
+    "sha256": "bab43f32e2168852eee59d67df08451c5621a7b24f535bcb9bbf206071bbe1ab"
   },
   {
     "file": "facebook-captions.txt",
@@ -21,11 +21,11 @@
   },
   {
     "file": "facebook-zh.txt",
-    "sha256": "bb12556e13f7e8b2e770fe9303c9d218b1c1be018c8b29cb8e77bd4e5cb32f0d"
+    "sha256": "0a7a44d14fe2efc87d95b470b358fc62daea26697e48b5b618dae1f08006cd4e"
   },
   {
     "file": "full-article.html",
-    "sha256": "c241e00bb134bb486baa3f57a5af9562a668c4fe0f824e342ade00bfb36d2409"
+    "sha256": "5e1c6c565d0bb6b76af136c85c3488ddc8edbe097f1b80fc0246f5011af18d87"
   },
   {
     "file": "images/01-dario-amodei-wef-2026.jpg",
@@ -73,7 +73,7 @@
   },
   {
     "file": "publication.json",
-    "sha256": "8d481aa01c297349efee8d08a9781032fb06e6266d432ed59da1e579648c5239"
+    "sha256": "e67ab866a2fe6a8f61de931862462e9371e58c62e2f71ab033e114f387d9ae45"
   },
   {
     "file": "sources.md",
